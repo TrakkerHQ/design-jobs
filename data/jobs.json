@@ -1,82 +1,5 @@
 [
   {
-    "id": 18512339,
-    "company_display": "Str",
-    "title": "Graphic Design & Technical Communications Co-Op",
-    "location": "Woburn, MA",
-    "url": "https://job-boards.greenhouse.io/systemstechnologyresearch/jobs/4725252006",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-28T13:03:48+00:00",
-    "date_discovered": "2026-10-28T13:06:42.368404+00:00"
-  },
-  {
-    "id": 18512997,
-    "company_display": "Disney",
-    "title": "Graphic Design Intern",
-    "location": "Lisbon, Portugal",
-    "url": "https://join.disneycareers.com/global/en/job/10162502",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-10-28T14:36:05+00:00",
-    "date_discovered": "2026-10-28T14:50:53.480455+00:00"
-  },
-  {
-    "id": 18513250,
-    "company_display": "Estee Lauder Companies",
-    "title": "Graphic & Product Design Assistant Intern",
-    "location": "Paris, FR-75, France",
-    "url": "https://careers.elcompanies.com/careers/job/1168276051160",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-10-28T15:44:59.503071+00:00"
-  },
-  {
-    "id": 18513874,
-    "company_display": "Disney",
-    "title": "Walt Disney Animation Studios Product Design Intern, Summer 2027",
-    "location": "Burbank, California, USA",
-    "url": "https://join.disneycareers.com/global/en/job/10163096",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-28T17:07:40+00:00",
-    "date_discovered": "2026-10-28T17:22:26.068465+00:00"
-  },
-  {
-    "id": 18514746,
-    "company_display": "Sonos",
-    "title": "User Experience Intern",
-    "location": "Seattle, WA",
-    "url": "https://sonos.wd1.myworkdayjobs.com/en-US/Sonos/job/Seattle-WA/User-Experience-Intern_R2883-1",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-28T19:51:38.373832+00:00",
-    "date_discovered": "2026-10-28T19:51:38.966904+00:00"
-  },
-  {
-    "id": 18514749,
-    "company_display": "SharkNinja",
-    "title": "Spring 2027: Product Design Engineering Co-op, Advanced Development (January to June)",
-    "location": "Needham, MA, USA",
-    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720191006",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-28T20:05:26+00:00",
-    "date_discovered": "2026-10-28T20:06:39.426103+00:00"
-  },
-  {
-    "id": 18514830,
-    "company_display": "Merck",
-    "title": "2027 Future Talent Program - Device Development & Technology - Systems & Human Factors Engineering - Co-op",
-    "location": "USA - New Jersey - Rahway",
-    "url": "https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/USA---New-Jersey---Rahway/XMLNAME-2027-Future-Talent-Program---Device-Development---Technology---Systems---Human-Factors-Engineering---Co-op_R422538",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-28T20:16:45.950021+00:00",
-    "date_discovered": "2026-10-28T20:16:52.493433+00:00"
-  },
-  {
     "id": 18517471,
     "company_display": "Logitech",
     "title": "Spring Internship Program - Industrial Design Intern",
@@ -163,17 +86,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-10-29T20:41:54.817699+00:00"
-  },
-  {
-    "id": 18522208,
-    "company_display": "Philips",
-    "title": "Intern - Industrial Design - Murrysville, PA - Summer 2027",
-    "location": "Murrysville, Pennsylvania, USA",
-    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Murrysville-Pennsylvania-United-States/Intern---Industrial-Design---Murrysville--PA---Summer-2027_593133/apply?source=Philips_Career_Site",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-29T00:00:00+00:00",
-    "date_discovered": "2026-10-29T23:45:49.914679+00:00"
   },
   {
     "id": 18522860,
@@ -1043,6 +955,17 @@
     "country": "us",
     "updated_at": "2026-11-19T00:00:00+00:00",
     "date_discovered": "2026-11-19T21:45:45.251415+00:00"
+  },
+  {
+    "id": 18637755,
+    "company_display": "BCG",
+    "title": "Delivery \u200bAI UX Design Intern",
+    "location": "Casablanca, Morocco",
+    "url": "https://studenttalent.bcg.com/careerhub/explore/jobs/790313660795?post_onboarding_pid=790313660795&amp;show_apply=1&amp;profile_type=candidate&amp;customredirect=1&utm_source=Phenom",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-20T00:00:00+00:00",
+    "date_discovered": "2026-11-20T13:16:43.465768+00:00"
   },
   {
     "id": 18640089,
