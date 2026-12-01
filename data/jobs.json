@@ -1,49 +1,5 @@
 [
   {
-    "id": 18525933,
-    "company_display": "SharkNinja",
-    "title": "Spring 2027: HW UX/UI Design Co-op (January through June)",
-    "location": "Needham, MA, USA",
-    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721298006",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-30T15:52:57+00:00",
-    "date_discovered": "2026-10-30T16:06:51.225435+00:00"
-  },
-  {
-    "id": 18526165,
-    "company_display": "EA",
-    "title": "Quality Designer Co-op (Summer 2027)",
-    "location": "Vancouver, Canada \u2022 Role ID 216286 \u2022 Intern - Temporary Employee \u2022 EA Studios - Quality Verification",
-    "url": "https://jobs.ea.com/en_US/careers/JobDetail/Quality-Designer-Co-op/216286",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-10-30T16:39:53.828727+00:00"
-  },
-  {
-    "id": 18526883,
-    "company_display": "The New York Times",
-    "title": "Product Design Intern",
-    "location": "New York, NY",
-    "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4748241005",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-30T18:15:11+00:00",
-    "date_discovered": "2026-10-30T18:35:51.466300+00:00"
-  },
-  {
-    "id": 18527094,
-    "company_display": "The New York Times",
-    "title": "Editorial Design Intern, Wirecutter",
-    "location": "New York, NY",
-    "url": "https://job-boards.greenhouse.io/thenewyorktimes/jobs/4748518005",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-10-30T19:03:04+00:00",
-    "date_discovered": "2026-10-30T19:05:34.368160+00:00"
-  },
-  {
     "id": 18535734,
     "company_display": "Millerknoll",
     "title": "Intern Design",
@@ -803,17 +759,6 @@
     "date_discovered": "2026-11-19T13:43:01.929412+00:00"
   },
   {
-    "id": 18631629,
-    "company_display": "Medtronic",
-    "title": "Quality Engineer I - Design Quality (Surgical)",
-    "location": "North Haven, Connecticut, USA",
-    "url": "https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/North-Haven-Connecticut-United-States-of-America/Quality-Engineer-I---Design-Quality--Surgical-_R82018-1",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-19T15:15:41.635978+00:00",
-    "date_discovered": "2026-11-19T15:15:43.556005+00:00"
-  },
-  {
     "id": 18633189,
     "company_display": "ServiceNow",
     "title": "Associate Accessibility Engineer Intern",
@@ -946,17 +891,6 @@
     "date_discovered": "2026-11-24T00:07:30.065827+00:00"
   },
   {
-    "id": 18657203,
-    "company_display": "IBM",
-    "title": "Associate Designer-User Experience Design",
-    "location": "BANGKOK, TH",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=140005",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-24T12:06:39.563389+00:00"
-  },
-  {
     "id": 18658204,
     "company_display": "Schneider-Electric",
     "title": "Engineer I, Electrical Systems Design",
@@ -1021,5 +955,159 @@
     "country": "international",
     "updated_at": "2026-11-26T15:16:39.930311+00:00",
     "date_discovered": "2026-11-26T15:16:41.828516+00:00"
+  },
+  {
+    "id": 18689637,
+    "company_display": "Ing",
+    "title": "Intern, Operational Design, Controls and Resilience",
+    "location": "Singapore",
+    "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Singapore/Intern--Operational-Design--Controls-and-Resilience_REQ-10125506",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-30T06:11:37.085144+00:00",
+    "date_discovered": "2026-11-30T06:11:45.359121+00:00"
+  },
+  {
+    "id": 18692997,
+    "company_display": "Cushman & Wakefield",
+    "title": "EIC Graphic Design Intern",
+    "location": "New York, USA",
+    "url": "https://cw.wd1.myworkdayjobs.com/en-US/External/job/New-York-New-York-USA/EIC-Graphic-Design-Intern_R336957",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T18:39:51.749977+00:00",
+    "date_discovered": "2026-11-30T18:42:13.026744+00:00"
+  },
+  {
+    "id": 18693184,
+    "company_display": "Tapestry",
+    "title": "Assistant Designer, Ready to Wear",
+    "location": "New York, USA (Corporate Headquarters)",
+    "url": "https://tapestry.wd108.myworkdayjobs.com/en-US/Tapestry_Careers/job/New-York-New-York-USA-Corporate-Headquarters/Assistant-Designer--Ready-to-Wear_JR22721",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-11-30T19:07:50.323027+00:00",
+    "date_discovered": "2026-11-30T19:10:57.507498+00:00"
+  },
+  {
+    "id": 18694148,
+    "company_display": "Garmin",
+    "title": "CMF Designer Intern",
+    "location": "Olathe, Kansas",
+    "url": "https://careers-garmin.icims.com/jobs/19918/login",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T21:42:00+00:00",
+    "date_discovered": "2026-11-30T21:46:02.381026+00:00"
+  },
+  {
+    "id": 18694594,
+    "company_display": "Hyundai",
+    "title": "CAS Design Intern (Internship - Summer 2027)",
+    "location": "Irvine, CA",
+    "url": "https://careers-americas.hyundai.com/hatci/job/Irvine-CAS-Design-Intern-%28Internship-Summer-2027%29-CA-92618/1454604100/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-11-30T23:11:42.758240+00:00"
+  },
+  {
+    "id": 18695095,
+    "company_display": "Genmab",
+    "title": "Intern, Antibody Research & Technologies ((Project: Antibody Format Design and Function)",
+    "location": "Utrecht, Netherlands",
+    "url": "https://genmab.wd3.myworkdayjobs.com/Genmab_Careers_Site/job/Utrecht/Intern--Antibody-Research---Technologies---Project--Antibody-Format-Design-and-Function-_R18372/apply",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T00:00:00+00:00",
+    "date_discovered": "2026-12-01T00:17:43.859310+00:00"
+  },
+  {
+    "id": 18695798,
+    "company_display": "Adobe",
+    "title": "2027 Intern \u2013 Experience Design",
+    "location": "San Francisco; San Jose",
+    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-Intern---Experience-Design_R173804",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-01T02:18:28.963088+00:00",
+    "date_discovered": "2026-12-01T02:18:30.570195+00:00"
+  },
+  {
+    "id": 18697009,
+    "company_display": "Infineon",
+    "title": "Internship - Graphics Designer",
+    "location": "Melaka",
+    "url": "https://jobs.infineon.com/careers/job/563808972255095",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T06:10:42.440245+00:00"
+  },
+  {
+    "id": 18697597,
+    "company_display": "Robinhood",
+    "title": "Product Design Intern (Summer 2027)",
+    "location": "New York, NY",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-01T08:00:35+00:00",
+    "date_discovered": "2026-12-01T09:00:20.644898+00:00"
+  },
+  {
+    "id": 18697721,
+    "company_display": "Microsoft",
+    "title": "Product Design: Internship Opportunities for University Students",
+    "location": "USA, Washington, Redmond",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557004807",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T09:11:56.351043+00:00"
+  },
+  {
+    "id": 18697726,
+    "company_display": "Microsoft",
+    "title": "UX Engineer: Intern Opportunities for University Students",
+    "location": "USA, Washington, Redmond",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T09:11:56.567251+00:00"
+  },
+  {
+    "id": 18697727,
+    "company_display": "Microsoft",
+    "title": "UX Research: Intern Opportunities for University Students",
+    "location": "USA, Washington, Redmond",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557078227",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-01T09:11:56.586233+00:00"
+  },
+  {
+    "id": 18697816,
+    "company_display": "Marriott",
+    "title": "Graphic Design Intern",
+    "location": "Dubai, United Arab Emirates",
+    "url": "https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26156862",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T00:00:00+00:00",
+    "date_discovered": "2026-12-01T10:08:41.045183+00:00"
+  },
+  {
+    "id": 18697819,
+    "company_display": "PwC",
+    "title": "Clients & Markets - Multimedia Design Off-Cycle Internship (Jul - Dec 27)",
+    "location": "Singapore",
+    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Clients---Markets---Multimedia-Design-Off-Cycle-Internship--Jul---Dec-27-_777387WD",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T10:01:22.741338+00:00",
+    "date_discovered": "2026-12-01T10:08:44.839164+00:00"
   }
 ]
