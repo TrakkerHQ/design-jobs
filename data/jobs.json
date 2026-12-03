@@ -1,27 +1,5 @@
 [
   {
-    "id": 18535734,
-    "company_display": "Millerknoll",
-    "title": "Intern Design",
-    "location": "DK - Copenhagen",
-    "url": "https://millerknoll.wd1.myworkdayjobs.com/en-US/MillerKnoll/job/DK---Copenhagen/Intern-Design_JR109952",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-02T11:15:35.174302+00:00",
-    "date_discovered": "2026-11-02T11:15:37.920647+00:00"
-  },
-  {
-    "id": 18537022,
-    "company_display": "Thomson Reuters",
-    "title": "Reuters News Internship Program 2027 (Temp Guild) - Graphics, New York",
-    "location": "USA, New York",
-    "url": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/United-States-of-America-New-York-New-York/Reuters-News-Internship-Program--Temp-Guild----New-York_JREQ204985",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-02T15:48:22.137271+00:00",
-    "date_discovered": "2026-11-02T15:48:24.576370+00:00"
-  },
-  {
     "id": 18539595,
     "company_display": "Rockwell Automation",
     "title": "Co-op, User Experience - Robotics",
@@ -792,6 +770,17 @@
     "date_discovered": "2026-11-19T21:45:45.251415+00:00"
   },
   {
+    "id": 18636761,
+    "company_display": "Blizzard",
+    "title": "Blizzard 2027 Summer Internships - Game Design (Systems Design)",
+    "location": "Irvine, California, USA",
+    "url": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Game-Design--Systems-Design-_R028377/apply",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-19T00:00:00+00:00",
+    "date_discovered": "2026-11-20T08:10:41.447604+00:00"
+  },
+  {
     "id": 18637755,
     "company_display": "BCG",
     "title": "Delivery \u200bAI UX Design Intern",
@@ -1164,5 +1153,82 @@
     "country": "international",
     "updated_at": "2026-12-02T03:18:21.094889+00:00",
     "date_discovered": "2026-12-02T03:18:27.672909+00:00"
+  },
+  {
+    "id": 18707366,
+    "company_display": "Applied Materials",
+    "title": "2027 Instructional Systems Designer Intern/Co-Op-Bachelor's (Austin, TX)",
+    "location": "Austin, TX",
+    "url": "https://careers.appliedmaterials.com/careers/job/790319584426",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-02T18:46:13.735305+00:00"
+  },
+  {
+    "id": 18708597,
+    "company_display": "Adobe",
+    "title": "2027 University Graduate - User Researcher",
+    "location": "San Jose",
+    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---User-Researcher_R173576",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-12-02T22:18:28.994683+00:00",
+    "date_discovered": "2026-12-02T22:18:29.943658+00:00"
+  },
+  {
+    "id": 18708670,
+    "company_display": "Hyundai",
+    "title": "UX Prototype Intern (Internship - Summer 2027)",
+    "location": "Irvine, CA",
+    "url": "https://careers-americas.hyundai.com/hatci/job/Irvine-UX-Prototype-Intern-%28Internship-Summer-2027%29-CA-92618/1455403700/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-02T22:42:30.055410+00:00"
+  },
+  {
+    "id": 18711720,
+    "company_display": "ABB",
+    "title": "Associate Designer part time",
+    "location": "Brno, Jihomoravsk\u00fd kraj, Czechia",
+    "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Brno-Jihomoravsk-kraj-Czechia/Associate-Designer-part-time_JR00055110/apply",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-03T00:00:00+00:00",
+    "date_discovered": "2026-12-03T11:14:01.106043+00:00"
+  },
+  {
+    "id": 18711774,
+    "company_display": "Jabil",
+    "title": "Mold Design Co-op / Internship",
+    "location": "Clinton, MA",
+    "url": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Clinton-MA/Mold-Design-Co-op---Internship_J2473289",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-03T12:05:42.701968+00:00",
+    "date_discovered": "2026-12-03T12:06:42.101073+00:00"
+  },
+  {
+    "id": 18712954,
+    "company_display": "Amazon",
+    "title": "UX Researcher Intern",
+    "location": "Madrid, Community of Madrid, ESP",
+    "url": "https://www.amazon.jobs/en/jobs/10620015/ux-researcher-intern",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-03T15:48:03.197587+00:00"
+  },
+  {
+    "id": 18713884,
+    "company_display": "Hyundai",
+    "title": "GDC Exterior Design Intern (Internship - Summer 2027)",
+    "location": "El Segundo, CA",
+    "url": "https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-Exterior-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1455676400/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-03T18:42:26.649135+00:00"
   }
 ]
