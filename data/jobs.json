@@ -1,16 +1,5 @@
 [
   {
-    "id": 18539595,
-    "company_display": "Rockwell Automation",
-    "title": "Co-op, User Experience - Robotics",
-    "location": "Waterloo, Ontario, Canada",
-    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External-Rockwell-Automation-Early-Careers/job/Waterloo-Ontario-Canada/Co-op--User-Experience---Robotics_R26-8569-2",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-02T23:46:41.048707+00:00",
-    "date_discovered": "2026-11-02T23:47:16.061349+00:00"
-  },
-  {
     "id": 18544822,
     "company_display": "Skild-Ai",
     "title": "Founding Brand Design Intern",
@@ -1221,6 +1210,17 @@
     "date_discovered": "2026-12-03T15:48:03.197587+00:00"
   },
   {
+    "id": 18713489,
+    "company_display": "Maximus",
+    "title": "2027 Summer Future of Work Intern \u2013 Process & Workflow Design",
+    "location": "Posted 30-Nov-2026 \u2022 Job ID #45232",
+    "url": "https://maximus.avature.net/careers/Job-Description/2027-Summer-Future-of-Work-Intern-Process-Workflow-Design-Remote-USA-Remote/45232",
+    "skill_level": "intern",
+    "country": null,
+    "updated_at": null,
+    "date_discovered": "2026-12-03T17:40:01.380387+00:00"
+  },
+  {
     "id": 18713884,
     "company_display": "Hyundai",
     "title": "GDC Exterior Design Intern (Internship - Summer 2027)",
@@ -1230,5 +1230,38 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-03T18:42:26.649135+00:00"
+  },
+  {
+    "id": 18714981,
+    "company_display": "Crocs",
+    "title": "CMG & Trend Footwear Design Intern",
+    "location": "Westwood, MA",
+    "url": "https://careers-crocsinc.jobs.hr.cloud.sap/job/Westwood-CMG-&-Trend-Footwear-Design-Intern-MA-02090/1455779200/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-03T21:42:55.318375+00:00"
+  },
+  {
+    "id": 18715365,
+    "company_display": "Draper",
+    "title": "Systems Concepts & Design Intern (Summer 2027)",
+    "location": "Cambridge, MA",
+    "url": "https://draper.wd5.myworkdayjobs.com/en-US/Draper_Careers/job/Cambridge-MA/Systems-Concepts---Design-Intern--Summer-2027-_JR003210",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-03T22:47:42.601177+00:00",
+    "date_discovered": "2026-12-03T22:47:43.166403+00:00"
+  },
+  {
+    "id": 18715844,
+    "company_display": "Crusoe",
+    "title": "Digital Design Intern",
+    "location": "San Francisco, CA - US",
+    "url": "https://jobs.ashbyhq.com/Crusoe/904d72f0-abf2-4c83-9819-8deb52f9c8a8",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-04T00:13:27.270000+00:00",
+    "date_discovered": "2026-12-04T00:37:21.374885+00:00"
   }
 ]
