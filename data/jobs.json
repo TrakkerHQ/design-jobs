@@ -1,27 +1,5 @@
 [
   {
-    "id": 18544822,
-    "company_display": "Skild-Ai",
-    "title": "Founding Brand Design Intern",
-    "location": "San Mateo, CA",
-    "url": "https://job-boards.greenhouse.io/skildai-careers/jobs/5471524008",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-03T20:02:33+00:00",
-    "date_discovered": "2026-11-03T20:07:11.925566+00:00"
-  },
-  {
-    "id": 18545451,
-    "company_display": "Ogilvy",
-    "title": "Junior Copywriter",
-    "location": "New York",
-    "url": "https://www.ogilvy.com/careers/4742988005?gh_jid=4742988005",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-03T21:43:11+00:00",
-    "date_discovered": "2026-11-03T22:06:56.723592+00:00"
-  },
-  {
     "id": 18547459,
     "company_display": "Raytheon",
     "title": "Engineering Development Program, Test Equipment Design, Engineer I (Onsite)",
@@ -1263,5 +1241,60 @@
     "country": "us",
     "updated_at": "2026-12-04T00:13:27.270000+00:00",
     "date_discovered": "2026-12-04T00:37:21.374885+00:00"
+  },
+  {
+    "id": 18718211,
+    "company_display": "IBM",
+    "title": "Associate Designer-User Experience Design",
+    "location": "BANGKOK, TH",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=140006",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-04T12:40:33.909865+00:00"
+  },
+  {
+    "id": 18720551,
+    "company_display": "Meta",
+    "title": "Product Design Intern, Human Interface",
+    "location": "Seattle, WA; Burlingame, CA",
+    "url": "https://www.metacareers.com/profile/job_details/975658808735541/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-04T19:35:13+00:00",
+    "date_discovered": "2026-12-04T19:35:55.755612+00:00"
+  },
+  {
+    "id": 18720709,
+    "company_display": "Gentex",
+    "title": "UI/UX Design Summer Intern 2027",
+    "location": "Zeeland, MI",
+    "url": "https://gentex.wd5.myworkdayjobs.com/en-US/Gentex/job/Zeeland-MI/UI-UX-Design-Summer-Intern-2027_REQ026809",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-04T19:49:32.929526+00:00",
+    "date_discovered": "2026-12-04T19:49:33.637202+00:00"
+  },
+  {
+    "id": 18721037,
+    "company_display": "Ge",
+    "title": "External Designer Intern (Design)",
+    "location": "Queretaro",
+    "url": "https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Queretaro/External-Designer-Intern--Design-_R5044228-2",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-04T20:46:36.803776+00:00",
+    "date_discovered": "2026-12-04T20:46:39.388642+00:00"
+  },
+  {
+    "id": 18721293,
+    "company_display": "Toyota-Material-Handling",
+    "title": "Product Design & Experience Co-Op",
+    "location": "Columbus, IN",
+    "url": "https://myjobs.adp.com/tmhcareers/cx/job-details?reqId=5001241678900",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-04T21:43:04.302328+00:00"
   }
 ]
