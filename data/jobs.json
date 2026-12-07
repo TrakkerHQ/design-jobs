@@ -1,71 +1,5 @@
 [
   {
-    "id": 18554959,
-    "company_display": "Logitech",
-    "title": "Spring Internship Program - User Experience Engineer Intern",
-    "location": "Hsinchu, Taiwan",
-    "url": "https://logitech.wd5.myworkdayjobs.com/en-US/Logitech/job/Hsinchu-Taiwan/Spring-Internship-Program---User-Experience-Engineer-Intern_148730",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-05T10:14:05.827854+00:00",
-    "date_discovered": "2026-11-05T10:14:06.376419+00:00"
-  },
-  {
-    "id": 18555629,
-    "company_display": "Agilent",
-    "title": "Content Design Student Worker",
-    "location": "Denmark-Glostrup",
-    "url": "https://agilent.wd5.myworkdayjobs.com/en-US/Agilent_Student_Careers/job/Denmark-Glostrup/Content-Design-Student-Worker_4040257",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-05T13:18:17.228017+00:00",
-    "date_discovered": "2026-11-05T13:18:17.745632+00:00"
-  },
-  {
-    "id": 18558290,
-    "company_display": "Dana",
-    "title": "Manufacturing Tooling and Process Design Intern",
-    "location": "Boucherville",
-    "url": "https://jobs.dana.com/job/Boucherville-Manufacturing-Tooling-and-Process-Design-Intern-Queb-Canada/1448322000/",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-05T21:14:16.753746+00:00"
-  },
-  {
-    "id": 18559251,
-    "company_display": "Stripe",
-    "title": "Product Design Intern",
-    "location": "San Francisco, Seattle, New York City",
-    "url": "https://stripe.com/jobs/search?gh_jid=8332681",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-06T00:04:32+00:00",
-    "date_discovered": "2026-11-06T00:06:09.036400+00:00"
-  },
-  {
-    "id": 18559252,
-    "company_display": "Stripe",
-    "title": "Product Design Intern",
-    "location": "Toronto",
-    "url": "https://stripe.com/jobs/search?gh_jid=8332683",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-06T00:04:45+00:00",
-    "date_discovered": "2026-11-06T00:06:09.051728+00:00"
-  },
-  {
-    "id": 18560571,
-    "company_display": "Schneider-Electric",
-    "title": "Internship -Industrial Design",
-    "location": "Adelaide, Australia",
-    "url": "https://careers-se.icims.com/jobs/139990/login",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-06T00:00:00+00:00",
-    "date_discovered": "2026-11-06T04:10:57.934946+00:00"
-  },
-  {
     "id": 18560954,
     "company_display": "IBM",
     "title": "Designer-User Experience Design Intern",
@@ -473,17 +407,6 @@
     "date_discovered": "2026-11-17T02:35:31.430422+00:00"
   },
   {
-    "id": 18615736,
-    "company_display": "Shield AI",
-    "title": "EWIS Harness Design - Engineer I - New Grad",
-    "location": "Seattle, WA, USA",
-    "url": "https://jobs.ashbyhq.com/shield/a0ea5b02-79ed-48e8-b2a6-e31443dd5411",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-05T19:40:36.026000+00:00",
-    "date_discovered": "2026-11-17T02:49:00.864898+00:00"
-  },
-  {
     "id": 18616113,
     "company_display": "Havas",
     "title": "Grpahic Designer Assistant",
@@ -867,17 +790,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-11-30T23:11:42.758240+00:00"
-  },
-  {
-    "id": 18695095,
-    "company_display": "Genmab",
-    "title": "Intern, Antibody Research & Technologies ((Project: Antibody Format Design and Function)",
-    "location": "Utrecht, Netherlands",
-    "url": "https://genmab.wd3.myworkdayjobs.com/Genmab_Careers_Site/job/Utrecht/Intern--Antibody-Research---Technologies---Project--Antibody-Format-Design-and-Function-_R18372/apply",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-01T00:00:00+00:00",
-    "date_discovered": "2026-12-01T00:17:43.859310+00:00"
   },
   {
     "id": 18695798,
