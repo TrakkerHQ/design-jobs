@@ -1,71 +1,5 @@
 [
   {
-    "id": 18560954,
-    "company_display": "IBM",
-    "title": "Designer-User Experience Design Intern",
-    "location": "BANGKOK, TH",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=140163",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-06T07:04:58.946136+00:00"
-  },
-  {
-    "id": 18562639,
-    "company_display": "Matchgroup",
-    "title": "Product Design Intern",
-    "location": "Los Angeles, California",
-    "url": "https://jobs.lever.co/matchgroup/dff2b57b-17a7-4ac7-b193-1ca6f143cfc2",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-06T14:35:20.635338+00:00"
-  },
-  {
-    "id": 18562643,
-    "company_display": "Matchgroup",
-    "title": "User Experience Research Intern",
-    "location": "Los Angeles, California",
-    "url": "https://jobs.lever.co/matchgroup/e2747122-5e35-4230-9d54-8d274dd0a713",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-06T14:35:20.719164+00:00"
-  },
-  {
-    "id": 18563142,
-    "company_display": "S&P Global",
-    "title": "Summer Intern, Business Content Design & Production",
-    "location": "Massachusetts, USA",
-    "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Massachusetts-US/Summer-Intern--Business-Content-Design---Production_332657",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-06T15:49:03.897441+00:00",
-    "date_discovered": "2026-11-06T15:49:04.494186+00:00"
-  },
-  {
-    "id": 18563912,
-    "company_display": "Skydio",
-    "title": "UX Product Design Intern - Winter 2027",
-    "location": "San Mateo, California, USA",
-    "url": "https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-06T17:49:17.303000+00:00",
-    "date_discovered": "2026-11-06T18:06:53.544565+00:00"
-  },
-  {
-    "id": 18565690,
-    "company_display": "AEP",
-    "title": "Customer Design Technician Associate",
-    "location": "Pt. Pleasant, WV",
-    "url": "https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Pt-Pleasant-WV/Customer-Design-Technician-Associate_R20829",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-06T23:18:26.954301+00:00",
-    "date_discovered": "2026-11-06T23:18:27.406683+00:00"
-  },
-  {
     "id": 18574358,
     "company_display": "Capri-Holdings",
     "title": "2027 Capri Holdings Summer Corporate Internship Program \u2013 Creative Services & Marketing",
@@ -792,6 +726,17 @@
     "date_discovered": "2026-11-30T23:11:42.758240+00:00"
   },
   {
+    "id": 18695095,
+    "company_display": "Genmab",
+    "title": "Intern, Antibody Research & Technologies ((Project: Antibody Format Design and Function)",
+    "location": "Utrecht, Netherlands",
+    "url": "https://genmab.wd3.myworkdayjobs.com/Genmab_Careers_Site/job/Utrecht/Intern--Antibody-Research---Technologies---Project--Antibody-Format-Design-and-Function-_R18372/apply",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T00:00:00+00:00",
+    "date_discovered": "2026-12-01T00:17:43.859310+00:00"
+  },
+  {
     "id": 18695798,
     "company_display": "Adobe",
     "title": "2027 Intern \u2013 Experience Design",
@@ -1120,5 +1065,60 @@
     "country": "us",
     "updated_at": "2026-12-04T00:00:00+00:00",
     "date_discovered": "2026-12-05T05:47:58.452919+00:00"
+  },
+  {
+    "id": 18728556,
+    "company_display": "Infineon",
+    "title": "Internship - Innovation and Communications Assistant",
+    "location": "Singapore",
+    "url": "https://jobs.infineon.com/careers/job/563808972492547",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-07T06:10:31.732576+00:00"
+  },
+  {
+    "id": 18729420,
+    "company_display": "Schneider-Electric",
+    "title": "Engineer I, Electrical Systems Design",
+    "location": "India",
+    "url": "https://careers-se.icims.com/jobs/147529/login",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-07T00:00:00+00:00",
+    "date_discovered": "2026-12-07T11:10:44.692073+00:00"
+  },
+  {
+    "id": 18731427,
+    "company_display": "ABB",
+    "title": "Associate designer part-time",
+    "location": "Brno, Jihomoravsk\u00fd kraj, Czechia",
+    "url": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Brno-Jihomoravsk-kraj-Czechia/Associate-designer-part-time_JR00055348/apply",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-07T00:00:00+00:00",
+    "date_discovered": "2026-12-07T17:20:01.787435+00:00"
+  },
+  {
+    "id": 18732379,
+    "company_display": "Duolingo",
+    "title": "Creative Technology, Thrive Intern",
+    "location": "Pittsburgh, PA",
+    "url": "https://careers.duolingo.com/jobs/8974248002?gh_jid=8974248002",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-07T20:00:02+00:00",
+    "date_discovered": "2026-12-07T20:05:16.582242+00:00"
+  },
+  {
+    "id": 18732380,
+    "company_display": "Duolingo",
+    "title": "Motion Designer Thrive Intern",
+    "location": "Detroit, MI",
+    "url": "https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-07T20:00:03+00:00",
+    "date_discovered": "2026-12-07T20:05:16.622776+00:00"
   }
 ]
