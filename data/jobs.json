@@ -1120,5 +1120,71 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-09T03:55:59.539393+00:00"
+  },
+  {
+    "id": 18741805,
+    "company_display": "Mondelez International",
+    "title": "Design Intern, R&D",
+    "location": "Thane, India",
+    "url": "https://mdlz.wd3.myworkdayjobs.com/en-US/External/job/Thane-India/Design-Intern--R-D_R-184075",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-09T08:08:19.315629+00:00",
+    "date_discovered": "2026-12-09T08:08:34.530183+00:00"
+  },
+  {
+    "id": 18742491,
+    "company_display": "Revvity",
+    "title": "UX & Product Design Intern (AI-Enabled Design Practice)",
+    "location": "United Kingdom - Remote",
+    "url": "https://revvity.wd103.myworkdayjobs.com/en-US/External/job/United-Kingdom---Remote/UX---Product-Design-Intern--AI-Enabled-Design-Practice-_JR-046208",
+    "skill_level": "intern",
+    "country": "remote",
+    "updated_at": "2026-12-09T11:14:26.298744+00:00",
+    "date_discovered": "2026-12-09T11:14:26.807762+00:00"
+  },
+  {
+    "id": 18742613,
+    "company_display": "Ing",
+    "title": "Design & Research - Internship",
+    "location": "Bruxelles Avenue Marnix (ING)",
+    "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Bruxelles-Avenue-Marnix-ING/Design---Research---Internship_REQ-10125560",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-09T12:12:10.186941+00:00",
+    "date_discovered": "2026-12-09T12:12:12.764002+00:00"
+  },
+  {
+    "id": 18743420,
+    "company_display": "Bristol Myers Squibb",
+    "title": "Radiopharmaceutical Engineering and Design - Fall Co-op",
+    "location": "Indianapolis - RayzeBio - IN",
+    "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Indianapolis---RayzeBio---IN/Radiopharmaceutical-Engineering-and-Design---Fall-Co-op_R1609417",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-09T14:47:40.001387+00:00",
+    "date_discovered": "2026-12-09T14:47:57.288504+00:00"
+  },
+  {
+    "id": 18744733,
+    "company_display": "Thermofisher",
+    "title": "Intern - Learning Experience Design UX/UI",
+    "location": "Brno, Czechia",
+    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Brno-Czechia/Intern---Learning-Experience-Design-UX-UI_R-01374076/apply",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-09T00:00:00+00:00",
+    "date_discovered": "2026-12-09T18:18:11.484089+00:00"
+  },
+  {
+    "id": 18748540,
+    "company_display": "Workato",
+    "title": "Intern, Product Management",
+    "location": "Singapore",
+    "url": "https://www.workato.com/careers?gh_jid=8971856002#open-roles",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-10T08:31:35+00:00",
+    "date_discovered": "2026-12-10T09:00:38.842153+00:00"
   }
 ]
