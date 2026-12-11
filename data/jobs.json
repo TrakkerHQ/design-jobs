@@ -1,93 +1,5 @@
 [
   {
-    "id": 18574358,
-    "company_display": "Capri-Holdings",
-    "title": "2027 Capri Holdings Summer Corporate Internship Program \u2013 Creative Services & Marketing",
-    "location": "NY Metro Area",
-    "url": "https://capri.wd1.myworkdayjobs.com/en-US/Michael_Kors/job/NY-Metro-Area/XMLNAME-2027-Capri-Holdings-Summer-Corporate-Internship-Program---Creative-Services---Marketing_R_787641",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-09T14:49:16.789959+00:00",
-    "date_discovered": "2026-11-09T14:49:19.069687+00:00"
-  },
-  {
-    "id": 18574733,
-    "company_display": "Scout-Motors",
-    "title": "Intern, Design",
-    "location": "Novi, Michigan, USA",
-    "url": "https://job-boards.greenhouse.io/scoutmotors/jobs/5287121007",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-09T15:49:01+00:00",
-    "date_discovered": "2026-11-09T16:07:10.481852+00:00"
-  },
-  {
-    "id": 18575037,
-    "company_display": "Warner Bros. Discovery",
-    "title": "WB Games Design Co-op: Needham, MA - January-May 2027",
-    "location": "MA Needham 117 Kendrick St",
-    "url": "https://warnerbros.wd5.myworkdayjobs.com/en-US/global/job/MA-Needham-117-Kendrick-St/WB-Games-Game-Design-Co-op--Needham--MA---January-May-2027_R000109848",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-09T16:49:37.203267+00:00",
-    "date_discovered": "2026-11-09T16:49:42.535934+00:00"
-  },
-  {
-    "id": 18575187,
-    "company_display": "Icf",
-    "title": "2027 Summer Intern, Learning Solutions Designer (Reston, VA)",
-    "location": "Reston, VA",
-    "url": "https://icf.wd5.myworkdayjobs.com/en-US/ICFExternal_Career_Site/job/Reston-VA/XMLNAME-2027-Summer-Intern--Learning-Solutions-Designer--Reston--VA-_R2603779",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-09T17:19:21.325134+00:00",
-    "date_discovered": "2026-11-09T17:19:22.066811+00:00"
-  },
-  {
-    "id": 18576005,
-    "company_display": "Duolingo",
-    "title": "Product Designer, Thrive Intern",
-    "location": "Pittsburgh, PA",
-    "url": "https://careers.duolingo.com/jobs/8933791002?gh_jid=8933791002",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-09T20:00:05+00:00",
-    "date_discovered": "2026-11-09T20:05:17.687463+00:00"
-  },
-  {
-    "id": 18577600,
-    "company_display": "Pinterest",
-    "title": "Product Design Intern (USA)",
-    "location": "San Francisco, CA, US; Remote, USA",
-    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8350814",
-    "skill_level": "intern",
-    "country": "remote",
-    "updated_at": "2026-11-10T00:58:51+00:00",
-    "date_discovered": "2026-11-10T01:05:25.140611+00:00"
-  },
-  {
-    "id": 18577968,
-    "company_display": "Johnson Controls",
-    "title": "Intern, Design & Estimation Engineering",
-    "location": "Singapore-Singapore-Singapore",
-    "url": "https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Singapore-Singapore-Singapore/Intern--Design---Estimation-Engineering_WD30284733",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-10T02:07:19.319235+00:00",
-    "date_discovered": "2026-11-10T02:13:25.566383+00:00"
-  },
-  {
-    "id": 18579485,
-    "company_display": "Dept",
-    "title": "Intern Brand Design",
-    "location": "Amsterdam, Rotterdam",
-    "url": "https://job-boards.greenhouse.io/dept/jobs/8355282",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-10T09:49:15+00:00",
-    "date_discovered": "2026-11-10T10:01:18.410982+00:00"
-  },
-  {
     "id": 18579820,
     "company_display": "IBM",
     "title": "Associate Designer-User Experience Design",
@@ -726,6 +638,17 @@
     "date_discovered": "2026-11-30T23:11:42.758240+00:00"
   },
   {
+    "id": 18695095,
+    "company_display": "Genmab",
+    "title": "Intern, Antibody Research & Technologies ((Project: Antibody Format Design and Function)",
+    "location": "Utrecht, Netherlands",
+    "url": "https://genmab.wd3.myworkdayjobs.com/Genmab_Careers_Site/job/Utrecht/Intern--Antibody-Research---Technologies---Project--Antibody-Format-Design-and-Function-_R18372/apply",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-01T00:00:00+00:00",
+    "date_discovered": "2026-12-01T00:17:43.859310+00:00"
+  },
+  {
     "id": 18695798,
     "company_display": "Adobe",
     "title": "2027 Intern \u2013 Experience Design",
@@ -968,17 +891,6 @@
     "date_discovered": "2026-12-04T00:37:21.374885+00:00"
   },
   {
-    "id": 18718211,
-    "company_display": "IBM",
-    "title": "Associate Designer-User Experience Design",
-    "location": "BANGKOK, TH",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=140006",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-04T12:40:33.909865+00:00"
-  },
-  {
     "id": 18720551,
     "company_display": "Meta",
     "title": "Product Design Intern, Human Interface",
@@ -1186,5 +1098,82 @@
     "country": "international",
     "updated_at": "2026-12-10T08:31:35+00:00",
     "date_discovered": "2026-12-10T09:00:38.842153+00:00"
+  },
+  {
+    "id": 18749743,
+    "company_display": "Infineon",
+    "title": "User Research Trainee (f/m/div)",
+    "location": "Porto (Maia)",
+    "url": "https://jobs.infineon.com/careers/job/563808972506440",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-10T13:53:18.469097+00:00"
+  },
+  {
+    "id": 18750900,
+    "company_display": "Hyundai",
+    "title": "Structures Engineering Design Intern (Internship - Summer 2027)",
+    "location": "Ann Arbor, MI",
+    "url": "https://careers-americas.hyundai.com/hatci/job/Ann-Arbor-Structures-Engineering-Design-Intern-%28Internship-Summer-2027%29-MI-48108/1457636200/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-10T17:42:26.109590+00:00"
+  },
+  {
+    "id": 18750901,
+    "company_display": "Hyundai",
+    "title": "Interior Engineering Design Intern (Internship - Summer 2027)",
+    "location": "Ann Arbor, MI",
+    "url": "https://careers-americas.hyundai.com/hatci/job/Ann-Arbor-Interior-Engineering-Design-Intern-%28Internship-Summer-2027%29-MI-48108/1457634500/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-10T17:42:26.135398+00:00"
+  },
+  {
+    "id": 18751584,
+    "company_display": "AstraZeneca",
+    "title": "Biologics Engineering Intern: Benchmarking AI-Guided Bispecific Antibody Design and Characterization",
+    "location": "US - Gaithersburg - MD",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Gaithersburg---MD/Biologics-Engineering-Intern--Benchmarking-AI-Guided-Bispecific-Antibody-Design-and-Characterization_R-266326",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-10T19:38:36.161547+00:00",
+    "date_discovered": "2026-12-10T19:41:47.092346+00:00"
+  },
+  {
+    "id": 18752251,
+    "company_display": "News Corp",
+    "title": "Spring 2027 Internship Program - Product Designer Intern",
+    "location": "Spain - Barcelona",
+    "url": "https://dowjones.wd1.myworkdayjobs.com/en-US/Dow_Jones_Career/job/Spain---Barcelona/Spring-2027-Internship-Program---Product-Designer-Intern_Job_Req_56887",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-10T21:19:13.641527+00:00",
+    "date_discovered": "2026-12-10T21:19:15.280922+00:00"
+  },
+  {
+    "id": 18752435,
+    "company_display": "CrowdStrike",
+    "title": "IT Launch Intern (Summer 2027)",
+    "location": "USA - Sunnyvale, CA; USA - Austin, TX; USA - Redmond, WA",
+    "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-10T21:48:55.411933+00:00",
+    "date_discovered": "2026-12-10T21:48:56.639312+00:00"
+  },
+  {
+    "id": 18755508,
+    "company_display": "Lego",
+    "title": "Student Worker - Design & Innovation Skill Development",
+    "location": "Not specified",
+    "url": "https://lego.wd103.myworkdayjobs.com/en-US/LEGO_External/job/Billund/Student-Worker---Design---Innovation-Skill-Development_0000040975",
+    "skill_level": "intern",
+    "country": null,
+    "updated_at": "2026-12-11T10:13:52.123470+00:00",
+    "date_discovered": "2026-12-11T10:13:52.729176+00:00"
   }
 ]
