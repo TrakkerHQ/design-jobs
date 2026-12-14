@@ -1,27 +1,5 @@
 [
   {
-    "id": 18593446,
-    "company_display": "EA",
-    "title": "Brand Design Intern - Summer 2027",
-    "location": "Vancouver, Canada \u2022 Role ID 216217 \u2022 Intern - Temporary Employee \u2022 Marketing",
-    "url": "https://jobs.ea.com/en_US/careers/JobDetail/Brand-Design-Intern-Summer-2027/216217",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-12T14:09:11.567599+00:00"
-  },
-  {
-    "id": 18594737,
-    "company_display": "SharkNinja",
-    "title": "Spring 2027: Digital & Website Technology Intern",
-    "location": "Needham, MA, USA",
-    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4728326006",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-12T17:10:11+00:00",
-    "date_discovered": "2026-11-12T17:37:40.704552+00:00"
-  },
-  {
     "id": 18600931,
     "company_display": "Pacvue",
     "title": "Graphic Design Intern",
@@ -1120,5 +1098,49 @@
     "country": "us",
     "updated_at": "2026-12-11T00:00:00+00:00",
     "date_discovered": "2026-12-12T01:16:41.867885+00:00"
+  },
+  {
+    "id": 18764920,
+    "company_display": "Silicon-Labs",
+    "title": "Engineer I - SW Design",
+    "location": "Hyderabad",
+    "url": "https://silabs.wd1.myworkdayjobs.com/en-US/SiliconLabsCareers/job/Hyderabad/Engineer-I---SW-Design_21161-1",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-13T17:49:23.553178+00:00",
+    "date_discovered": "2026-12-13T17:49:23.885917+00:00"
+  },
+  {
+    "id": 18766100,
+    "company_display": "Rbc",
+    "title": "2027 Wealth Management, Summer Product Design (4-16 Months)",
+    "location": "TORONTO, Ontario, Canada",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-Product-Design--4-16-Months-_R-0000194766-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-14T05:09:11.024784+00:00",
+    "date_discovered": "2026-12-14T05:09:45.798505+00:00"
+  },
+  {
+    "id": 18766102,
+    "company_display": "Rbc",
+    "title": "2027 Wealth Management, Summer UX Designer Intern (4-8 months)",
+    "location": "TORONTO, Ontario, Canada",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Wealth-Management--Summer-UX-Designer-Intern--4-8-months-_R-0000194779-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-14T05:09:11.064643+00:00",
+    "date_discovered": "2026-12-14T05:09:45.875794+00:00"
+  },
+  {
+    "id": 18766576,
+    "company_display": "Sephora",
+    "title": "Intern, Design, Fragrance Marketing",
+    "location": "San Francisco",
+    "url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Design%2C-Fragrance-Marketing-CA-USA_519969/1380694155/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-14T08:08:30.996136+00:00"
   }
 ]
