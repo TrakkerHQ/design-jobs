@@ -1,71 +1,5 @@
 [
   {
-    "id": 18600931,
-    "company_display": "Pacvue",
-    "title": "Graphic Design Intern",
-    "location": "US Remote",
-    "url": "https://job-boards.greenhouse.io/pacvue/jobs/6261128004",
-    "skill_level": "intern",
-    "country": "remote",
-    "updated_at": "2026-11-13T15:57:13+00:00",
-    "date_discovered": "2026-11-13T16:07:18.573101+00:00"
-  },
-  {
-    "id": 18603551,
-    "company_display": "Nike",
-    "title": "NIKE, Inc. Product Graphics Design Internship",
-    "location": "Beaverton, Oregon",
-    "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Product-Graphics-Design-Internship_R-97437",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-13T23:17:02.150828+00:00",
-    "date_discovered": "2026-11-13T23:17:03.456369+00:00"
-  },
-  {
-    "id": 18603552,
-    "company_display": "Nike",
-    "title": "NIKE, Inc. Footwear Design Internship",
-    "location": "Beaverton, Oregon",
-    "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Footwear-Design-Internship_R-97436",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-13T23:17:02.151336+00:00",
-    "date_discovered": "2026-11-13T23:17:03.468729+00:00"
-  },
-  {
-    "id": 18603553,
-    "company_display": "Nike",
-    "title": "NIKE, Inc. Apparel Design Internship",
-    "location": "Beaverton, Oregon",
-    "url": "https://nike.wd1.myworkdayjobs.com/en-US/nke/job/Beaverton-Oregon/NIKE--Inc-Apparel-Design-Internship_R-97433",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-13T23:17:02.151671+00:00",
-    "date_discovered": "2026-11-13T23:17:03.480751+00:00"
-  },
-  {
-    "id": 18603979,
-    "company_display": "Intuit",
-    "title": "Winter 2027: Product Design Co-op, Intuit Design System (8 months)",
-    "location": "Toronto, Canada",
-    "url": "https://jobs.intuit.com/job/toronto/winter-2027-product-design-co-op-intuit-design-system-8-months/27595/103274381168",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-14T00:41:22.094664+00:00"
-  },
-  {
-    "id": 18604819,
-    "company_display": "Zoox",
-    "title": "Industrial Design Intern [Summer 2027]",
-    "location": "Foster City, CA",
-    "url": "https://jobs.lever.co/zoox/23867c45-d2df-4f87-86ff-244c864614cd",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-14T03:06:40.709883+00:00"
-  },
-  {
     "id": 18612515,
     "company_display": "Reliable-Robotics",
     "title": "Displays Engineer Intern (Summer 2027)",
@@ -1100,17 +1034,6 @@
     "date_discovered": "2026-12-12T01:16:41.867885+00:00"
   },
   {
-    "id": 18764920,
-    "company_display": "Silicon-Labs",
-    "title": "Engineer I - SW Design",
-    "location": "Hyderabad",
-    "url": "https://silabs.wd1.myworkdayjobs.com/en-US/SiliconLabsCareers/job/Hyderabad/Engineer-I---SW-Design_21161-1",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-12-13T17:49:23.553178+00:00",
-    "date_discovered": "2026-12-13T17:49:23.885917+00:00"
-  },
-  {
     "id": 18766100,
     "company_display": "Rbc",
     "title": "2027 Wealth Management, Summer Product Design (4-16 Months)",
@@ -1142,5 +1065,126 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-14T08:08:30.996136+00:00"
+  },
+  {
+    "id": 18767000,
+    "company_display": "Motorola Solutions",
+    "title": "Industrial Design Intern",
+    "location": "Bangalore, India",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India/Industrial-Design-Intern_R71591",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-14T10:12:33.448554+00:00",
+    "date_discovered": "2026-12-14T10:12:36.822275+00:00"
+  },
+  {
+    "id": 18767074,
+    "company_display": "Hyundai",
+    "title": "GDC - CMF Design Intern (Internship - Summer 2027)",
+    "location": "El Segundo, CA",
+    "url": "https://careers-americas.hyundai.com/hatci/job/El-Segundo-GDC-CMF-Design-Intern-%28Internship-Summer-2027%29-CA-90245/1458245200/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-14T11:07:46.580409+00:00"
+  },
+  {
+    "id": 18767233,
+    "company_display": "Hyundai",
+    "title": "HDC - Visualization Design Intern (Internship - Summer 2027)",
+    "location": "Irvine, CA",
+    "url": "https://careers-americas.hyundai.com/hatci/job/Irvine-HDC-Visualization-Design-Intern-%28Internship-Summer-2027%29-CA-92618/1458248700/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-14T12:08:35.291187+00:00"
+  },
+  {
+    "id": 18767354,
+    "company_display": "Honeywell",
+    "title": "User Exp Designer I",
+    "location": "Bengaluru, Karnataka, India",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/162966",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-14T00:00:00+00:00",
+    "date_discovered": "2026-12-14T12:41:10.999237+00:00"
+  },
+  {
+    "id": 18767832,
+    "company_display": "Micron",
+    "title": "Intern, NAND PI Design Rule",
+    "location": "Fab 10N/X, Singapore",
+    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Fab-10NX-Singapore/Intern--NAND-PI-Design-Rule_JR119364",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-14T14:07:21.216274+00:00",
+    "date_discovered": "2026-12-14T14:11:56.258538+00:00"
+  },
+  {
+    "id": 18768006,
+    "company_display": "Rbc",
+    "title": "Summer 2027 Student \u2013 Researcher Design- Digital Design, Personal Banking",
+    "location": "TORONTO, Ontario, Canada",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Researcher-Design--Digital-Design--Personal-Banking_R-0000194912-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-14T14:45:03.314453+00:00",
+    "date_discovered": "2026-12-14T14:45:10.468469+00:00"
+  },
+  {
+    "id": 18768007,
+    "company_display": "Rbc",
+    "title": "Summer 2027 Student \u2013 Product Design (Interaction and Visual)- Digital Design, Personal Banking",
+    "location": "TORONTO, Ontario, Canada",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/Summer-2027-Student---Product-Design--Interaction-and-Visual---Digital-Design--Personal-Banking_R-0000194914-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-14T14:45:03.490971+00:00",
+    "date_discovered": "2026-12-14T14:45:10.496103+00:00"
+  },
+  {
+    "id": 18768201,
+    "company_display": "Rbc",
+    "title": "2027 Summer - CRE, Global Workplace Experience & Design Intern (4 Months)",
+    "location": "TORONTO, Ontario, Canada",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---CRE--Global-Workplace-Experience---Design-Intern--4-Months-_R-0000194670-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-14T15:15:06.022381+00:00",
+    "date_discovered": "2026-12-14T15:15:08.446413+00:00"
+  },
+  {
+    "id": 18769623,
+    "company_display": "Baxter",
+    "title": "UI/UX Industrial Design Co-op",
+    "location": "Batesville, Indiana",
+    "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Batesville-Indiana/UI-UX-Industrial-Design-Co-op_JR-213561-2",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-14T19:18:16.292245+00:00",
+    "date_discovered": "2026-12-14T19:18:17.163515+00:00"
+  },
+  {
+    "id": 18769777,
+    "company_display": "Adobe",
+    "title": "2027 Intern - Design Program Manager, Internal Communications",
+    "location": "Seattle; San Francisco",
+    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/Seattle/XMLNAME-2027-Intern---Design-Program-Manager--Internal-Communications_R173608",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-14T19:48:32.645914+00:00",
+    "date_discovered": "2026-12-14T19:48:33.320623+00:00"
+  },
+  {
+    "id": 18769956,
+    "company_display": "Intuit",
+    "title": "Summer 2027: Design Technologist Intern",
+    "location": "Mountain View, California",
+    "url": "https://jobs.intuit.com/job/mountain-view/summer-2027-design-technologist-intern/27595/104608918912",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-14T20:40:24.338700+00:00"
   }
 ]
