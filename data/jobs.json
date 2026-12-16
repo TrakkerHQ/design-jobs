@@ -1056,17 +1056,6 @@
     "date_discovered": "2026-12-14T05:09:45.875794+00:00"
   },
   {
-    "id": 18766576,
-    "company_display": "Sephora",
-    "title": "Intern, Design, Fragrance Marketing",
-    "location": "San Francisco",
-    "url": "https://jobs.sephora.com/USA/job/San-Francisco-Intern%2C-Design%2C-Fragrance-Marketing-CA-USA_519969/1380694155/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-14T08:08:30.996136+00:00"
-  },
-  {
     "id": 18767000,
     "company_display": "Motorola Solutions",
     "title": "Industrial Design Intern",
@@ -1186,5 +1175,27 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-14T20:40:24.338700+00:00"
+  },
+  {
+    "id": 18775764,
+    "company_display": "Fortive",
+    "title": "Industrial Design Intern",
+    "location": "Everett, WA, USA",
+    "url": "https://fortive.eightfold.ai/careers/job/893399147569",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-15T18:24:58.238522+00:00"
+  },
+  {
+    "id": 18777301,
+    "company_display": "Adobe",
+    "title": "2027 University Graduate - Associate Product Designer",
+    "location": "San Francisco",
+    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Associate-Product-Designer_R173572",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-12-15T23:17:19.999557+00:00",
+    "date_discovered": "2026-12-15T23:17:20.805310+00:00"
   }
 ]
