@@ -836,17 +836,6 @@
     "date_discovered": "2026-12-08T23:35:26.592021+00:00"
   },
   {
-    "id": 18741274,
-    "company_display": "Microsoft",
-    "title": "Product Design INTERN",
-    "location": "USA, Washington, Redmond",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557114189",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-09T03:55:59.539393+00:00"
-  },
-  {
     "id": 18742491,
     "company_display": "Revvity",
     "title": "UX & Product Design Intern (AI-Enabled Design Practice)",
@@ -856,17 +845,6 @@
     "country": "remote",
     "updated_at": "2026-12-09T11:14:26.298744+00:00",
     "date_discovered": "2026-12-09T11:14:26.807762+00:00"
-  },
-  {
-    "id": 18742613,
-    "company_display": "Ing",
-    "title": "Design & Research - Internship",
-    "location": "Bruxelles Avenue Marnix (ING)",
-    "url": "https://ing.wd3.myworkdayjobs.com/en-US/ICSGBLCOR/job/Bruxelles-Avenue-Marnix-ING/Design---Research---Internship_REQ-10125560",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-09T12:12:10.186941+00:00",
-    "date_discovered": "2026-12-09T12:12:12.764002+00:00"
   },
   {
     "id": 18743420,
@@ -1197,5 +1175,38 @@
     "country": "us",
     "updated_at": "2026-12-15T23:17:19.999557+00:00",
     "date_discovered": "2026-12-15T23:17:20.805310+00:00"
+  },
+  {
+    "id": 18782133,
+    "company_display": "JLL",
+    "title": "JLL Design Workplace Intern",
+    "location": "Chicago, IL",
+    "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Chicago-IL/JLL-Design-Workplace-Intern_REQ551358",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-16T19:10:18.355707+00:00",
+    "date_discovered": "2026-12-16T19:11:35.618381+00:00"
+  },
+  {
+    "id": 18782787,
+    "company_display": "Icf",
+    "title": "2027 Summer Intern, Landscape Designer (CA - Remote)",
+    "location": "Sacramento, CA",
+    "url": "https://icf.wd5.myworkdayjobs.com/en-US/ICFExternal_Career_Site/job/Sacramento-CA/XMLNAME-2027-Summer-Intern--Landscape-Designer--CA---Remote-_R2604127",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-16T21:17:51.054573+00:00",
+    "date_discovered": "2026-12-16T21:17:51.563159+00:00"
+  },
+  {
+    "id": 18783266,
+    "company_display": "Honeywell",
+    "title": "User Experience Design Intern (Bachelor's)",
+    "location": "Atlanta, GA, USA",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159357",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-16T00:00:00+00:00",
+    "date_discovered": "2026-12-16T23:10:18.585651+00:00"
   }
 ]
