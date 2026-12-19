@@ -1,60 +1,5 @@
 [
   {
-    "id": 18615632,
-    "company_display": "Zoox",
-    "title": "UX Designer Intern [Summer 2027]",
-    "location": "Foster City, CA",
-    "url": "https://jobs.lever.co/zoox/6a2a0d85-f466-4177-8236-eac6e2df2e93",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-17T02:35:31.430422+00:00"
-  },
-  {
-    "id": 18616113,
-    "company_display": "Havas",
-    "title": "Grpahic Designer Assistant",
-    "location": "Puteaux",
-    "url": "https://havas.wd3.myworkdayjobs.com/en-US/GroupExternalCareerSite/job/Puteaux/Grpahic-Designer-Assistant_JR0101691",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-17T02:59:37.854374+00:00",
-    "date_discovered": "2026-11-17T03:02:58.664835+00:00"
-  },
-  {
-    "id": 18616161,
-    "company_display": "Workday",
-    "title": "Intern, UI/UX Product Manager",
-    "location": "Costa Rica",
-    "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/Costa-Rica/Intern--UI-UX-Product-Manager_JR-0111665",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-17T03:01:16.938924+00:00",
-    "date_discovered": "2026-11-17T03:04:56.021753+00:00"
-  },
-  {
-    "id": 18617262,
-    "company_display": "SharkNinja",
-    "title": "Product Design Engineering Intern",
-    "location": "UK - London, Battersea Power Station",
-    "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726667006",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-17T09:56:44+00:00",
-    "date_discovered": "2026-11-17T10:01:30.724946+00:00"
-  },
-  {
-    "id": 18620368,
-    "company_display": "Garmin",
-    "title": "Product Designer Intern",
-    "location": "Olathe, Kansas",
-    "url": "https://careers-garmin.icims.com/jobs/22511/login",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-17T20:08:00+00:00",
-    "date_discovered": "2026-11-17T20:16:33.401325+00:00"
-  },
-  {
     "id": 18624632,
     "company_display": "Estee Lauder Companies",
     "title": "Graphic Design School Internship",
@@ -75,17 +20,6 @@
     "country": "us",
     "updated_at": "2026-11-18T16:40:11.804174+00:00",
     "date_discovered": "2026-11-18T16:41:43.359281+00:00"
-  },
-  {
-    "id": 18626342,
-    "company_display": "State Street",
-    "title": "UX/UI Design Intern - Full-time Internship (Jan - June 2027)",
-    "location": "Burlington, Massachusetts, USA",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Burlington-Massachusetts/UX-UI-Design-Intern---Full-time-Internship--Jan---June-2027-_R-801275-1/apply",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-18T00:00:00+00:00",
-    "date_discovered": "2026-11-18T18:44:30.420866+00:00"
   },
   {
     "id": 18628230,
@@ -869,17 +803,6 @@
     "date_discovered": "2026-12-10T21:19:15.280922+00:00"
   },
   {
-    "id": 18752435,
-    "company_display": "CrowdStrike",
-    "title": "IT Launch Intern (Summer 2027)",
-    "location": "USA - Sunnyvale, CA; USA - Austin, TX; USA - Redmond, WA",
-    "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/job/USA---Sunnyvale-CA/IT-Launch-Intern--Summer-2027-_R31046",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-10T21:48:55.411933+00:00",
-    "date_discovered": "2026-12-10T21:48:56.639312+00:00"
-  },
-  {
     "id": 18755508,
     "company_display": "Lego",
     "title": "Student Worker - Design & Innovation Skill Development",
@@ -1164,5 +1087,38 @@
     "country": "us",
     "updated_at": "2026-12-17T21:18:19.318504+00:00",
     "date_discovered": "2026-12-17T21:18:19.861458+00:00"
+  },
+  {
+    "id": 18791560,
+    "company_display": "IBM",
+    "title": "Designer-User Experience Design Intern",
+    "location": "Singapore, SG",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=147021",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-18T12:40:19.687922+00:00"
+  },
+  {
+    "id": 18793120,
+    "company_display": "Universal Music Group",
+    "title": "Universal Music Group 2027 Summer Internship Program: Global Technology (Graduate Student Program)",
+    "location": "New York",
+    "url": "https://umusic.wd5.myworkdayjobs.com/en-US/UMGUS/job/New-York-New-York/Universal-Music-Group-2027-Summer-Internship-Program--Global-Technology--Graduate-Student-Program-_UMG-28535",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-18T17:19:20.036630+00:00",
+    "date_discovered": "2026-12-18T17:19:20.481232+00:00"
+  },
+  {
+    "id": 18793611,
+    "company_display": "Millerknoll",
+    "title": "Product Design Intern",
+    "location": "CT - Stamford",
+    "url": "https://millerknoll.wd1.myworkdayjobs.com/en-US/MillerKnoll/job/CT---Stamford/Product-Design-Intern_JR110255-1",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-18T18:48:16.929892+00:00",
+    "date_discovered": "2026-12-18T18:48:18.272868+00:00"
   }
 ]
