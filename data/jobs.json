@@ -1,38 +1,5 @@
 [
   {
-    "id": 18624632,
-    "company_display": "Estee Lauder Companies",
-    "title": "Graphic Design School Internship",
-    "location": "Brussels, BE-BRU, Belgium",
-    "url": "https://careers.elcompanies.com/careers/job/1168276694255",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-18T13:44:33.847628+00:00"
-  },
-  {
-    "id": 18625642,
-    "company_display": "JLL",
-    "title": "Graphic Designer I",
-    "location": "Columbus, OH",
-    "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Columbus-OH/Graphic-Designer-I_REQ548890",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-18T16:40:11.804174+00:00",
-    "date_discovered": "2026-11-18T16:41:43.359281+00:00"
-  },
-  {
-    "id": 18628230,
-    "company_display": "Sigma Computing",
-    "title": "Product Design Graduate Intern (Summer 2027)",
-    "location": "San Francisco, CA",
-    "url": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8208914003",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-19T00:22:15+00:00",
-    "date_discovered": "2026-11-19T00:35:32.863819+00:00"
-  },
-  {
     "id": 18630593,
     "company_display": "AbbVie",
     "title": "Motion Designer - Internship",
@@ -75,28 +42,6 @@
     "country": "remote",
     "updated_at": "2026-11-19T19:47:45.618663+00:00",
     "date_discovered": "2026-11-19T19:47:46.049209+00:00"
-  },
-  {
-    "id": 18633975,
-    "company_display": "Blizzard",
-    "title": "Blizzard 2027 Summer Internships - Card Design",
-    "location": "Irvine, California, USA",
-    "url": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Card-Design_R028379/apply",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-19T00:00:00+00:00",
-    "date_discovered": "2026-11-19T21:45:45.251415+00:00"
-  },
-  {
-    "id": 18636761,
-    "company_display": "Blizzard",
-    "title": "Blizzard 2027 Summer Internships - Game Design (Systems Design)",
-    "location": "Irvine, California, USA",
-    "url": "https://xboxgaming.wd1.myworkdayjobs.com/Blizzard_External_Careers/job/Irvine---Blizzard---Blizzard-Way/Blizzard-2027-Summer-Internships---Game-Design--Systems-Design-_R028377/apply",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-19T00:00:00+00:00",
-    "date_discovered": "2026-11-20T08:10:41.447604+00:00"
   },
   {
     "id": 18637755,
@@ -1087,17 +1032,6 @@
     "country": "us",
     "updated_at": "2026-12-17T21:18:19.318504+00:00",
     "date_discovered": "2026-12-17T21:18:19.861458+00:00"
-  },
-  {
-    "id": 18791560,
-    "company_display": "IBM",
-    "title": "Designer-User Experience Design Intern",
-    "location": "Singapore, SG",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=147021",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-18T12:40:19.687922+00:00"
   },
   {
     "id": 18793120,
