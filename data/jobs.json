@@ -1,60 +1,5 @@
 [
   {
-    "id": 18630593,
-    "company_display": "AbbVie",
-    "title": "Motion Designer - Internship",
-    "location": "Boulogne-Billancourt, IDF",
-    "url": "https://jobs.smartrecruiters.com/AbbVie/3743990016959356-motion-designer-internship",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-19T11:24:30.045000+00:00",
-    "date_discovered": "2026-11-19T12:02:21.501819+00:00"
-  },
-  {
-    "id": 18631092,
-    "company_display": "Coty",
-    "title": "Fragrance Design Intern",
-    "location": "Geneva",
-    "url": "https://careers.coty.com/job/Geneva-Fragrance-Design-Intern-GE-1290/1458886833/",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-19T13:43:01.929412+00:00"
-  },
-  {
-    "id": 18633189,
-    "company_display": "ServiceNow",
-    "title": "Associate Accessibility Engineer Intern",
-    "location": "Dublin, Ireland",
-    "url": "https://jobs.smartrecruiters.com/ServiceNow/744000162586889-associate-accessibility-engineer-intern",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-19T19:07:07.873000+00:00",
-    "date_discovered": "2026-11-19T19:37:10.102643+00:00"
-  },
-  {
-    "id": 18633297,
-    "company_display": "Centene",
-    "title": "Technology Summer 2027 Intern (Undergraduate)",
-    "location": "Remote-FL",
-    "url": "https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-FL/Centene-2027-Undergraduate-Summer-Intern_1660476",
-    "skill_level": "intern",
-    "country": "remote",
-    "updated_at": "2026-11-19T19:47:45.618663+00:00",
-    "date_discovered": "2026-11-19T19:47:46.049209+00:00"
-  },
-  {
-    "id": 18637755,
-    "company_display": "BCG",
-    "title": "Delivery \u200bAI UX Design Intern",
-    "location": "Casablanca, Morocco",
-    "url": "https://studenttalent.bcg.com/careerhub/explore/jobs/790313660795?post_onboarding_pid=790313660795&amp;show_apply=1&amp;profile_type=candidate&amp;customredirect=1&utm_source=Phenom",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-20T00:00:00+00:00",
-    "date_discovered": "2026-11-20T13:16:43.465768+00:00"
-  },
-  {
     "id": 18640089,
     "company_display": "Method-Design",
     "title": "Residency Internship Program - Design",
@@ -1032,6 +977,17 @@
     "country": "us",
     "updated_at": "2026-12-17T21:18:19.318504+00:00",
     "date_discovered": "2026-12-17T21:18:19.861458+00:00"
+  },
+  {
+    "id": 18791560,
+    "company_display": "IBM",
+    "title": "Designer-User Experience Design Intern",
+    "location": "Singapore, SG",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=147021",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-18T12:40:19.687922+00:00"
   },
   {
     "id": 18793120,
