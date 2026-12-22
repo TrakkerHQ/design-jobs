@@ -1,60 +1,5 @@
 [
   {
-    "id": 18640089,
-    "company_display": "Method-Design",
-    "title": "Residency Internship Program - Design",
-    "location": "London - Remote",
-    "url": "https://job-boards.greenhouse.io/method/jobs/6302663003",
-    "skill_level": "intern",
-    "country": "remote",
-    "updated_at": "2026-11-20T19:23:38+00:00",
-    "date_discovered": "2026-11-20T19:36:49.474674+00:00"
-  },
-  {
-    "id": 18640090,
-    "company_display": "Method-Design",
-    "title": "Residency Internship Program - Design",
-    "location": "Mexico",
-    "url": "https://job-boards.greenhouse.io/method/jobs/8205866003",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-20T19:23:28+00:00",
-    "date_discovered": "2026-11-20T19:36:49.483645+00:00"
-  },
-  {
-    "id": 18640091,
-    "company_display": "Method-Design",
-    "title": "Residency Internship Program - Design",
-    "location": "Charlotte, Atlanta, Denver, New York, US- Remote",
-    "url": "https://job-boards.greenhouse.io/method/jobs/8205864003",
-    "skill_level": "intern",
-    "country": "remote",
-    "updated_at": "2026-11-20T19:23:55+00:00",
-    "date_discovered": "2026-11-20T19:36:49.488893+00:00"
-  },
-  {
-    "id": 18641493,
-    "company_display": "Amazon",
-    "title": "Design Technologist Intern FY2027 (Summer)",
-    "location": "Seattle, Washington, USA",
-    "url": "https://www.amazon.jobs/en/jobs/10610836/design-technologist-intern-fy2027-summer",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-20T23:18:27.236561+00:00"
-  },
-  {
-    "id": 18642365,
-    "company_display": "Lucid Motors",
-    "title": "Intern, Exterior Design, Sumer 2027",
-    "location": "Newark, CA",
-    "url": "https://lucidmotors.com/careers/search/5290848007?gh_jid=5290848007",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-21T01:44:12+00:00",
-    "date_discovered": "2026-11-21T02:06:27.365205+00:00"
-  },
-  {
     "id": 18646579,
     "company_display": "PwC",
     "title": "ETIC, Graphic Designer - Graduate Program",
@@ -638,17 +583,6 @@
     "date_discovered": "2026-12-10T09:00:38.842153+00:00"
   },
   {
-    "id": 18749743,
-    "company_display": "Infineon",
-    "title": "User Research Trainee (f/m/div)",
-    "location": "Porto (Maia)",
-    "url": "https://jobs.infineon.com/careers/job/563808972506440",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-10T13:53:18.469097+00:00"
-  },
-  {
     "id": 18750900,
     "company_display": "Hyundai",
     "title": "Structures Engineering Design Intern (Internship - Summer 2027)",
@@ -847,17 +781,6 @@
     "date_discovered": "2026-12-14T15:15:08.446413+00:00"
   },
   {
-    "id": 18769623,
-    "company_display": "Baxter",
-    "title": "UI/UX Industrial Design Co-op",
-    "location": "Batesville, Indiana",
-    "url": "https://baxter.wd1.myworkdayjobs.com/en-US/baxter/job/Batesville-Indiana/UI-UX-Industrial-Design-Co-op_JR-213561-2",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-14T19:18:16.292245+00:00",
-    "date_discovered": "2026-12-14T19:18:17.163515+00:00"
-  },
-  {
     "id": 18769777,
     "company_display": "Adobe",
     "title": "2027 Intern - Design Program Manager, Internal Communications",
@@ -922,17 +845,6 @@
     "country": "us",
     "updated_at": "2026-12-16T21:17:51.054573+00:00",
     "date_discovered": "2026-12-16T21:17:51.563159+00:00"
-  },
-  {
-    "id": 18783266,
-    "company_display": "Honeywell",
-    "title": "User Experience Design Intern (Bachelor's)",
-    "location": "Atlanta, GA, USA",
-    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/159357",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-16T00:00:00+00:00",
-    "date_discovered": "2026-12-16T23:10:18.585651+00:00"
   },
   {
     "id": 18784878,
@@ -1010,5 +922,93 @@
     "country": "us",
     "updated_at": "2026-12-18T18:48:16.929892+00:00",
     "date_discovered": "2026-12-18T18:48:18.272868+00:00"
+  },
+  {
+    "id": 18801725,
+    "company_display": "Motorola Solutions",
+    "title": "AI Native Experience Design Intern",
+    "location": "Bangalore, India (ZIN114)",
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-21T10:12:01.425961+00:00",
+    "date_discovered": "2026-12-21T10:12:02.276136+00:00"
+  },
+  {
+    "id": 18802823,
+    "company_display": "Oscar Health",
+    "title": "Product Design Intern",
+    "location": "New York, USA",
+    "url": "https://oscarhealth.com/careers/jobs?gh_jid=8484120",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-21T15:08:27+00:00",
+    "date_discovered": "2026-12-21T15:35:48.055347+00:00"
+  },
+  {
+    "id": 18803674,
+    "company_display": "Globalfoundries",
+    "title": "Site Design / Space Planning Intern (Summer 2027)",
+    "location": "USA - New York - Malta",
+    "url": "https://globalfoundries.wd1.myworkdayjobs.com/en-US/External/job/USA---New-York---Malta/Site-Design---Space-Planning-Intern--Summer-2027-_JR-2604653",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-21T18:13:32.041430+00:00",
+    "date_discovered": "2026-12-21T18:13:39.190710+00:00"
+  },
+  {
+    "id": 18803742,
+    "company_display": "Ge",
+    "title": "Communications Intern (Student)",
+    "location": "Queretaro",
+    "url": "https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Queretaro/Communications-Intern--Student-_R5044996",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-21T18:16:19.374682+00:00",
+    "date_discovered": "2026-12-21T18:16:23.222647+00:00"
+  },
+  {
+    "id": 18804341,
+    "company_display": "Synopsys",
+    "title": "Summer 2027: AI for Power and Ground Design Intern",
+    "location": "Sunnyvale",
+    "url": "https://synopsys.avature.net/careers/JobDetail/AI-for-Power-and-Ground-Design-Intern-20154/20154?businessTitle=Summer+2027%3A+AI+for+Power+and+Ground+Design+Intern",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-21T20:39:38.783467+00:00"
+  },
+  {
+    "id": 18804370,
+    "company_display": "Mit-Lincoln-Laboratory",
+    "title": "CAD Design Specialist CO-OP | Group 07-71 | June - November 2027",
+    "location": "Lexington, MA",
+    "url": "https://careers.ll.mit.edu/job/Lexington-CAD-Design-Specialist-CO-OP-Group-07-71-June-November-2027-MA-02420/1391103300/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-21T20:41:47.185219+00:00"
+  },
+  {
+    "id": 18804453,
+    "company_display": "AEP",
+    "title": "Customer Design Technician Associate",
+    "location": "Pikeville, KY",
+    "url": "https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Pikeville-KY/Customer-Design-Technician-Associate_R22010",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-12-21T20:47:07.951359+00:00",
+    "date_discovered": "2026-12-21T20:47:09.138442+00:00"
+  },
+  {
+    "id": 18804926,
+    "company_display": "Apple",
+    "title": "ESCI Safer Design & Manufacturing Intern",
+    "location": "USA",
+    "url": "https://jobs.apple.com/en-us/details/200683925/esci-safer-design-manufacturing-intern?team=STDNT",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-21T22:10:34.394000+00:00",
+    "date_discovered": "2026-12-21T22:37:40.508547+00:00"
   }
 ]
