@@ -583,6 +583,17 @@
     "date_discovered": "2026-12-10T09:00:38.842153+00:00"
   },
   {
+    "id": 18750633,
+    "company_display": "Interpublic",
+    "title": "Junior Copywriter",
+    "location": "New York, USA",
+    "url": "https://interpublic.wd5.myworkdayjobs.com/en-US/OMC/job/New-York-New-York-United-States-of-America/Junior-Copywriter_R19781",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-12-10T16:44:26.737605+00:00",
+    "date_discovered": "2026-12-10T16:44:42.076956+00:00"
+  },
+  {
     "id": 18750900,
     "company_display": "Hyundai",
     "title": "Structures Engineering Design Intern (Internship - Summer 2027)",
@@ -891,17 +902,6 @@
     "date_discovered": "2026-12-17T21:18:19.861458+00:00"
   },
   {
-    "id": 18791560,
-    "company_display": "IBM",
-    "title": "Designer-User Experience Design Intern",
-    "location": "Singapore, SG",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=147021",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-18T12:40:19.687922+00:00"
-  },
-  {
     "id": 18793120,
     "company_display": "Universal Music Group",
     "title": "Universal Music Group 2027 Summer Internship Program: Global Technology (Graduate Student Program)",
@@ -1010,5 +1010,60 @@
     "country": "us",
     "updated_at": "2026-12-21T22:10:34.394000+00:00",
     "date_discovered": "2026-12-21T22:37:40.508547+00:00"
+  },
+  {
+    "id": 18809635,
+    "company_display": "Disney",
+    "title": "UX Design Intern, New York NY OR Glendale CA, Summer 2027",
+    "location": "New York, USA",
+    "url": "https://join.disneycareers.com/global/en/job/10165895",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-22T19:09:45+00:00",
+    "date_discovered": "2026-12-22T19:15:35.340696+00:00"
+  },
+  {
+    "id": 18809636,
+    "company_display": "Disney",
+    "title": "UX Design Intern, Glendale CA, Summer 2027",
+    "location": "Glendale, California, USA",
+    "url": "https://join.disneycareers.com/global/en/job/10166038",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-22T19:05:56+00:00",
+    "date_discovered": "2026-12-22T19:15:35.354970+00:00"
+  },
+  {
+    "id": 18809637,
+    "company_display": "Disney",
+    "title": "Product Design Intern, Seattle WA, Summer 2027",
+    "location": "Seattle, Washington, USA",
+    "url": "https://join.disneycareers.com/global/en/job/10166922",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-22T19:03:00+00:00",
+    "date_discovered": "2026-12-22T19:15:35.359338+00:00"
+  },
+  {
+    "id": 18809638,
+    "company_display": "Disney",
+    "title": "UX Design Intern, San Francisco CA, Summer 2027",
+    "location": "San Francisco, California, USA",
+    "url": "https://join.disneycareers.com/global/en/job/10166043",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-22T19:00:39+00:00",
+    "date_discovered": "2026-12-22T19:15:35.363169+00:00"
+  },
+  {
+    "id": 18809639,
+    "company_display": "Disney",
+    "title": "UX Design Intern, Bristol CT, Summer 2027",
+    "location": "Bristol, Connecticut, USA",
+    "url": "https://join.disneycareers.com/global/en/job/10166040",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-22T18:58:07+00:00",
+    "date_discovered": "2026-12-22T19:15:35.367154+00:00"
   }
 ]
