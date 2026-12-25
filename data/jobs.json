@@ -1,27 +1,5 @@
 [
   {
-    "id": 18654334,
-    "company_display": "Illumio",
-    "title": "Product Design Intern",
-    "location": "Sunnyvale, California - HQ",
-    "url": "https://jobs.ashbyhq.com/illumio/a047eb49-ac58-46f7-9043-b226f74a5605",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-23T23:36:43.187000+00:00",
-    "date_discovered": "2026-11-24T00:07:30.065827+00:00"
-  },
-  {
-    "id": 18658204,
-    "company_display": "Schneider-Electric",
-    "title": "Engineer I, Electrical Systems Design",
-    "location": "Xiamen, China",
-    "url": "https://zhcareers-se.icims.com/jobs/141658/login",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-24T00:00:00+00:00",
-    "date_discovered": "2026-11-24T14:46:31.198196+00:00"
-  },
-  {
     "id": 18658662,
     "company_display": "Zynga",
     "title": "AI Artist Intern (UI) - Socialpoint",
@@ -913,17 +891,6 @@
     "date_discovered": "2026-12-18T18:48:18.272868+00:00"
   },
   {
-    "id": 18801725,
-    "company_display": "Motorola Solutions",
-    "title": "AI Native Experience Design Intern",
-    "location": "Bangalore, India (ZIN114)",
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Bangalore-India-ZIN114/AI-Native-Experience-Design-Intern_R71679",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-21T10:12:01.425961+00:00",
-    "date_discovered": "2026-12-21T10:12:02.276136+00:00"
-  },
-  {
     "id": 18802823,
     "company_display": "Oscar Health",
     "title": "Product Design Intern",
@@ -1087,5 +1054,38 @@
     "country": "us",
     "updated_at": "2026-12-23T22:07:10.134037+00:00",
     "date_discovered": "2026-12-23T22:11:21.786560+00:00"
+  },
+  {
+    "id": 18818456,
+    "company_display": "Cummins",
+    "title": "Product Systems Design - Co-Op Positions",
+    "location": "Columbus, IN, USA",
+    "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1006/job/2444424",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-24T00:00:00+00:00",
+    "date_discovered": "2026-12-24T06:07:05.654097+00:00"
+  },
+  {
+    "id": 18818457,
+    "company_display": "Cummins",
+    "title": "Product Systems Design - Summer Internship Positions",
+    "location": "Columbus, IN, USA",
+    "url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1006/job/2444425",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-24T00:00:00+00:00",
+    "date_discovered": "2026-12-24T06:07:05.696064+00:00"
+  },
+  {
+    "id": 18818839,
+    "company_display": "Rockwell Automation",
+    "title": "LCS Engineering Intern",
+    "location": "Shanghai, China",
+    "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Shanghai-China/LCS-Engineering-Intern_R26-9501",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-24T08:11:52.155008+00:00",
+    "date_discovered": "2026-12-24T08:11:58.283779+00:00"
   }
 ]
