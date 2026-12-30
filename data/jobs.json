@@ -803,17 +803,6 @@
     "date_discovered": "2026-12-17T21:18:19.861458+00:00"
   },
   {
-    "id": 18791560,
-    "company_display": "IBM",
-    "title": "Designer-User Experience Design Intern",
-    "location": "Singapore, SG",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=147021",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-18T12:40:19.687922+00:00"
-  },
-  {
     "id": 18793120,
     "company_display": "Universal Music Group",
     "title": "Universal Music Group 2027 Summer Internship Program: Global Technology (Graduate Student Program)",
@@ -878,17 +867,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-21T20:41:47.185219+00:00"
-  },
-  {
-    "id": 18804453,
-    "company_display": "AEP",
-    "title": "Customer Design Technician Associate",
-    "location": "Pikeville, KY",
-    "url": "https://aep.wd1.myworkdayjobs.com/en-US/AEPCareerSite/job/Pikeville-KY/Customer-Design-Technician-Associate_R22010",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-12-21T20:47:07.951359+00:00",
-    "date_discovered": "2026-12-21T20:47:09.138442+00:00"
   },
   {
     "id": 18804926,
@@ -1054,5 +1032,27 @@
     "country": "us",
     "updated_at": "2026-12-28T17:17:15.031646+00:00",
     "date_discovered": "2026-12-28T17:17:15.572449+00:00"
+  },
+  {
+    "id": 18840431,
+    "company_display": "Infineon",
+    "title": "Internship - Full Stack Application Development",
+    "location": "Singapore",
+    "url": "https://jobs.infineon.com/careers/job/563808972683488",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-29T10:16:32.582994+00:00"
+  },
+  {
+    "id": 18841850,
+    "company_display": "Salesforce",
+    "title": "Associate Product Designer, Slack (Early Career)",
+    "location": "California - San Francisco; New York - New York",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Associate-Product-Designer--Slack--Early-Career-_JR371696",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-12-29T16:42:18.608726+00:00",
+    "date_discovered": "2026-12-29T16:43:02.610837+00:00"
   }
 ]
