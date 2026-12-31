@@ -803,6 +803,17 @@
     "date_discovered": "2026-12-17T21:18:19.861458+00:00"
   },
   {
+    "id": 18791560,
+    "company_display": "IBM",
+    "title": "Designer-User Experience Design Intern",
+    "location": "Singapore, SG",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=147021",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-18T12:40:19.687922+00:00"
+  },
+  {
     "id": 18793120,
     "company_display": "Universal Music Group",
     "title": "Universal Music Group 2027 Summer Internship Program: Global Technology (Graduate Student Program)",
@@ -1054,5 +1065,104 @@
     "country": "us",
     "updated_at": "2026-12-29T16:42:18.608726+00:00",
     "date_discovered": "2026-12-29T16:43:02.610837+00:00"
+  },
+  {
+    "id": 18844698,
+    "company_display": "Livenationentertainment",
+    "title": "Creative Design Intern",
+    "location": "Beverly Hills, CA, USA",
+    "url": "https://livenation.wd503.myworkdayjobs.com/en-US/LNExternalSite/job/Beverly-Hills-CA-USA/Creative-Design-Intern_JR-94507-1",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-01T03:13:30.854902+00:00",
+    "date_discovered": "2026-12-30T03:14:39.393546+00:00"
+  },
+  {
+    "id": 18844874,
+    "company_display": "ServiceNow",
+    "title": "Assoc UI/UX Designer Intern",
+    "location": "Santa Clara, California, USA",
+    "url": "https://careers.servicenow.com/jobs/jbr0003419/assoc-uiux-designer-intern/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-10T00:00:00+00:00",
+    "date_discovered": "2026-12-30T03:22:10.576091+00:00"
+  },
+  {
+    "id": 18844881,
+    "company_display": "ServiceNow",
+    "title": "Associate Accessibility Engineer Intern",
+    "location": "Dublin, Ireland",
+    "url": "https://careers.servicenow.com/jobs/jbr0002613/associate-accessibility-engineer-intern/",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-25T00:00:00+00:00",
+    "date_discovered": "2026-12-30T03:22:10.829386+00:00"
+  },
+  {
+    "id": 18844883,
+    "company_display": "ServiceNow",
+    "title": "Experience Team \u2013 UX Research Internships \u2013 Summer 2027",
+    "location": "San Diego, California, USA",
+    "url": "https://careers.servicenow.com/jobs/jbr0003726/experience-team-ux-research-internships-summer-2027/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-25T00:00:00+00:00",
+    "date_discovered": "2026-12-30T03:22:10.969272+00:00"
+  },
+  {
+    "id": 18844891,
+    "company_display": "ServiceNow",
+    "title": "Experience Team \u2013 Associate Product Design Internships \u2013 Summer 2027",
+    "location": "San Diego, California, USA",
+    "url": "https://careers.servicenow.com/jobs/jbr0003747/experience-team-associate-product-design-internships-summer-2027/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-25T00:00:00+00:00",
+    "date_discovered": "2026-12-30T03:22:11.228534+00:00"
+  },
+  {
+    "id": 18844984,
+    "company_display": "SAP",
+    "title": "Product Creator, AI Experiences (Early Career)",
+    "location": "Sofia, Bulgaria",
+    "url": "https://jobs.sap.com/en/jobs/744000164790284/product-creator-ai-experiences-early-career/",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-02T13:09:54+00:00",
+    "date_discovered": "2026-12-30T03:22:32.669463+00:00"
+  },
+  {
+    "id": 18845187,
+    "company_display": "STMicroelectronics",
+    "title": "Internship - Secure Sw Designer",
+    "location": "Marcianise, Italy",
+    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637169409367",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-30T05:14:35.816336+00:00"
+  },
+  {
+    "id": 18845220,
+    "company_display": "Cigna",
+    "title": "User Experience Design -Co-Op/Intern (Non-US Only)- HIH",
+    "location": "Hyderabad, India",
+    "url": "https://cigna.wd5.myworkdayjobs.com/en-US/cignacareers/job/Hyderabad-India/User-Experience-Design--Co-Op-Intern--Non-US-Only---HIH_26013786",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-30T08:10:49.386301+00:00",
+    "date_discovered": "2026-12-30T08:10:50.050328+00:00"
+  },
+  {
+    "id": 18845255,
+    "company_display": "SAP",
+    "title": "User Experience Design Associate (f/m/d) AI (CXS)",
+    "location": "Berlin, Germany",
+    "url": "https://jobs.sap.com/en/jobs/744000169373489/user-experience-design-associate-fmd-ai-cxs/",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-30T09:18:44+00:00",
+    "date_discovered": "2026-12-30T10:09:37.284647+00:00"
   }
 ]
