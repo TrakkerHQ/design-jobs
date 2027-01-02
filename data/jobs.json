@@ -1,93 +1,5 @@
 [
   {
-    "id": 18697009,
-    "company_display": "Infineon",
-    "title": "Internship - Graphics Designer",
-    "location": "Melaka",
-    "url": "https://jobs.infineon.com/careers/job/563808972255095",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-01T06:10:42.440245+00:00"
-  },
-  {
-    "id": 18697597,
-    "company_display": "Robinhood",
-    "title": "Product Design Intern (Summer 2027)",
-    "location": "New York, NY",
-    "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-01T08:00:35+00:00",
-    "date_discovered": "2026-12-01T09:00:20.644898+00:00"
-  },
-  {
-    "id": 18697667,
-    "company_display": "PwC",
-    "title": "Clients & Markets - Multimedia Design Off-Cycle Internship (Jul - Dec 27)",
-    "location": "Singapore",
-    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Clients---Markets---Multimedia-Design-Off-Cycle-Internship--Jul---Dec-27-_777400WD",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-01T09:01:25.486359+00:00",
-    "date_discovered": "2026-12-01T09:08:25.568660+00:00"
-  },
-  {
-    "id": 18697721,
-    "company_display": "Microsoft",
-    "title": "Product Design: Internship Opportunities for University Students",
-    "location": "USA, Washington, Redmond",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557004807",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-01T09:11:56.351043+00:00"
-  },
-  {
-    "id": 18697726,
-    "company_display": "Microsoft",
-    "title": "UX Engineer: Intern Opportunities for University Students",
-    "location": "USA, Washington, Redmond",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557078228",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-01T09:11:56.567251+00:00"
-  },
-  {
-    "id": 18697727,
-    "company_display": "Microsoft",
-    "title": "UX Research: Intern Opportunities for University Students",
-    "location": "USA, Washington, Redmond",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557078227",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-01T09:11:56.586233+00:00"
-  },
-  {
-    "id": 18699706,
-    "company_display": "Sony Music Entertainment",
-    "title": "Summer 2027 Design and Production Internship, Los Angeles - Onsite",
-    "location": "USA, California, Los Angeles",
-    "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966042002",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-01T16:04:05+00:00",
-    "date_discovered": "2026-12-01T16:06:45.548646+00:00"
-  },
-  {
-    "id": 18699707,
-    "company_display": "Sony Music Entertainment",
-    "title": "Summer 2027 Design and Production Internship, New York - Onsite",
-    "location": "USA, New York",
-    "url": "https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966034002",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-01T16:03:53+00:00",
-    "date_discovered": "2026-12-01T16:06:45.566782+00:00"
-  },
-  {
     "id": 18703597,
     "company_display": "Crocs",
     "title": "Personalization Design Intern",
@@ -1065,5 +977,38 @@
     "country": "international",
     "updated_at": "2026-12-30T09:18:44+00:00",
     "date_discovered": "2026-12-30T10:09:37.284647+00:00"
+  },
+  {
+    "id": 18846135,
+    "company_display": "Adidas",
+    "title": "2027 US Undergraduate Internship - Apparel Designer: Women's Originals",
+    "location": "Portland",
+    "url": "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Apparel-Designer-Women's-Originals-OR/1469975933/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2027-01-01T09:07:18.467223+00:00"
+  },
+  {
+    "id": 18846137,
+    "company_display": "Adidas",
+    "title": "2027 US Undergraduate Internship - Footwear Designer: Color Materials Graphics CCP",
+    "location": "Portland",
+    "url": "https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Footwear-Designer-Color-Materials-Graphics-CCP-OR/1469954233/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2027-01-01T09:07:18.517714+00:00"
+  },
+  {
+    "id": 18846141,
+    "company_display": "Adidas",
+    "title": "2027 US Undergraduate Internship - Footwear Designer: Statement and Streetwear",
+    "location": "Los Angeles",
+    "url": "https://jobs.adidas-group.com/job/Los-Angeles-2027-US-Undergraduate-Internship-Footwear-Designer-Statement-and-Streetwear-CA/1469958533/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2027-01-01T09:07:18.623687+00:00"
   }
 ]
